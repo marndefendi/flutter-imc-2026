@@ -25,7 +25,15 @@ class _AppState extends State<App> {
           "$nome seu IMC é ${imc.toStringAsFixed(1)}, você esta abaixo do peso ideal";
     } else if (imc >= 24.9) {
       resultado =
-          "$nome seu IMC é ${imc.toStringAsFixed(1)}, você esta abaixo do peso ideal";
+          "$nome seu IMC é ${imc.toStringAsFixed(1)}, você esta com o peso ideial";
+    } else if (imc >= 25.9) {
+      resultado =
+          "$nome seu IMC é ${imc.toStringAsFixed(1)}, você esta com excesso de peso";
+    } else if (imc > 30) {
+      resultado = "$nome seu IMC é ${imc.toStringAsFixed(1)}, você esta obeso";
+    } else {
+      resultado =
+          "$nome seu IMC é ${imc.toStringAsFixed(1)}, você esta excessivamdente obeso";
     }
   }
 
